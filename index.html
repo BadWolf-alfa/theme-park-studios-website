@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Theme Park Studio — Constructor de parques 3D (En desarrollo)</title>
+  <meta name="description" content="Descubre Theme Park Studio, un constructor de parques temáticos en 3D con Three.js y Kotlin para Android. Funciones, DLCs modulares, especificaciones y hoja de ruta." />
+  <meta property="og:title" content="Theme Park Studio — OneTM Labs" />
+  <meta property="og:description" content="Constructor de parques temáticos 3D en desarrollo activo. Funciones, DLCs, especificaciones técnicas y hoja de ruta." />
+  <meta property="og:image" content="assets/hero-park.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0d1420" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600;700&family=Secular+One&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" id="brandLink">
+        <img src="assets/icon.png" alt="Theme Park Studio" class="brand-icon" width="36" height="36" />
+        <span class="brand-text">
+          <span class="brand-name">Theme Park Studio</span>
+          <span class="brand-meta">OneTM Labs</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" id="siteNav" aria-label="Primary navigation">
+        <a href="#features" data-i18n="nav.features">Funciones</a>
+        <a href="#dlcs" data-i18n="nav.dlcs">DLCs</a>
+        <a href="#specs" data-i18n="nav.specs">Especificaciones</a>
+        <a href="#roadmap" data-i18n="nav.roadmap">Pendiente</a>
+        <a href="#devlog" data-i18n="nav.devlog">Avances</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn is-active" id="langEsBtn" data-lang="es">ES</button>
+          <button type="button" class="lang-btn" id="langEnBtn" data-lang="en">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/hero-park.jpg" alt="" class="hero-img" />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <p class="hero-status" id="heroStatus">En desarrollo activo · Versión interna v2.23.0</p>
+          <h1 class="hero-title" id="heroTitle">Construye, dirige y recorre tu propio parque en 3D</h1>
+          <p class="hero-subtitle" id="heroSubtitle"></p>
+
+          <div class="hero-cta">
+            <a href="#features" class="btn btn-primary" id="heroCtaPrimary">Explorar funciones</a>
+            <a href="#roadmap" class="btn btn-secondary" id="heroCtaSecondary">Ver lo pendiente</a>
+          </div>
+
+          <p class="hero-note" id="heroNote"></p>
+        </div>
+      </div>
+
+      <div class="container stats-bar">
+        <div class="stats-grid" id="statsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Showcase -->
+    <section class="section showcase-section" id="showcase">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="showcaseEyebrow"></p>
+          <h2 class="section-title" id="showcaseTitle"></h2>
+        </div>
+
+        <div class="showcase-shell reveal">
+          <div class="showcase-tabs" id="showcaseTabs" role="tablist" aria-label="Project showcase"></div>
+          <div class="showcase-stage">
+            <img id="showcaseImg" src="assets/hero-park.jpg" alt="" class="showcase-img" />
+            <span class="concept-tag" id="conceptBadge">Arte conceptual</span>
+            <div class="showcase-caption">
+              <h3 id="showcaseHeading"></h3>
+              <p id="showcaseText"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section features-section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="featuresEyebrow"></p>
+          <h2 class="section-title" id="featuresTitle"></h2>
+          <p class="section-subtitle" id="featuresSubtitle"></p>
+        </div>
+
+        <div class="features-grid" id="featuresGrid"></div>
+      </div>
+    </section>
+
+    <!-- DLC Ecosystem -->
+    <section class="section dlcs-section" id="dlcs">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="dlcsEyebrow"></p>
+          <h2 class="section-title" id="dlcsTitle"></h2>
+          <p class="section-subtitle" id="dlcsSubtitle"></p>
+        </div>
+
+        <div class="dlcs-grid" id="dlcsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Technical Specs -->
+    <section class="section specs-section" id="specs">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="specsEyebrow"></p>
+          <h2 class="section-title" id="specsTitle"></h2>
+          <p class="section-subtitle" id="specsSubtitle"></p>
+        </div>
+
+        <div class="specs-board reveal" id="specsBoard"></div>
+      </div>
+    </section>
+
+    <!-- Roadmap / Pending -->
+    <section class="section roadmap-section" id="roadmap">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="roadmapEyebrow"></p>
+          <h2 class="section-title" id="roadmapTitle"></h2>
+          <p class="section-subtitle" id="roadmapSubtitle"></p>
+        </div>
+
+        <div class="roadmap-grid" id="roadmapGrid"></div>
+
+        <div class="no-download-banner reveal" id="noDownloadBanner">
+          <div class="no-download-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="12" y1="8" x2="12" y2="12"></line>
+              <line x1="12" y1="16" x2="12.01" y2="16"></line>
+            </svg>
+          </div>
+          <div>
+            <h3 id="noDownloadTitle"></h3>
+            <p id="noDownloadText"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Devlog -->
+    <section class="section devlog-section" id="devlog">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow" id="devlogEyebrow"></p>
+          <h2 class="section-title" id="devlogTitle"></h2>
+          <p class="section-subtitle" id="devlogSubtitle"></p>
+        </div>
+
+        <ol class="devlog-list reveal" id="devlogList"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand">
+          <img src="assets/icon.png" alt="Theme Park Studio" class="brand-icon" width="32" height="32" />
+          <span class="brand-text">
+            <span class="brand-name">Theme Park Studio</span>
+            <span class="brand-meta" id="footerDev">OneTM Labs</span>
+          </span>
+        </div>
+        <p class="footer-tagline" id="footerTagline"></p>
+      </div>
+
+      <div class="footer-meta">
+        <p id="footerContact"></p>
+        <p class="footer-muted" id="footerUpdateNote"></p>
+        <p class="footer-muted" id="footerRights"></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="data/project-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
