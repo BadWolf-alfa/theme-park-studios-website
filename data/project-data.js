@@ -19,7 +19,7 @@ window.TPS_DATA = {
   i18n: {
     es: {
       pageTitle: 'Theme Park Studio — Constructor de parques 3D (En desarrollo)',
-      pageDesc: 'Descubre Theme Park Studio, un constructor de parques temáticos en 3D con Three.js y Kotlin para Android. Funciones, DLCs modulares, especificaciones y hoja de ruta.',
+      pageDesc: 'Descubre Theme Park Studio, un constructor de parques temáticos en 3D (en desarrollo en Android, planificado para Windows, Linux, macOS y posible iOS) con base offline y futuro backend online para amigos, visitas e ingresos.',
       nav: {
         features: 'Funciones',
         dlcs: 'DLCs',
@@ -29,16 +29,16 @@ window.TPS_DATA = {
       },
       hero: {
         status: 'En desarrollo activo · Versión interna v2.23.0',
-        title: 'Construye, dirige y recorre tu propio parque en 3D',
-        subtitle: 'Theme Park Studio es un simulador y constructor de parques de atracciones 100% offline con Three.js y host nativo Kotlin para Android. Sin descargas públicas todavía: sigue aquí todas sus funciones y lo que queda por integrar.',
+        title: 'Construye, dirige y comparte tu propio parque en 3D',
+        subtitle: 'Theme Park Studio es un constructor y simulador de parques de atracciones en 3D con base jugable sin conexión y un backend online planificado para añadir amigos, visitar sus parques y que tus visitantes te generen dinero. Hoy se desarrolla sobre Android, con compatibilidad prevista para Windows, Linux, macOS y posiblemente iOS.',
         ctaPrimary: 'Explorar funciones',
         ctaSecondary: 'Ver lo pendiente',
         note: 'Nombre provisional · Sin descarga pública durante el desarrollo'
       },
       stats: [
-        { value: '100%', label: 'Offline (sin conexión)' },
+        { value: 'Offline + Online', label: 'Base local + backend social planificado' },
+        { value: 'Multiplataforma', label: 'Android · Windows · Linux · macOS · iOS*' },
         { value: 'v2.23.0', label: 'Compilación interna' },
-        { value: '3 DLCs', label: 'Módulos APK activos' },
         { value: 'ES / EN', label: 'Idiomas integrados' }
       ],
       showcase: {
@@ -67,8 +67,8 @@ window.TPS_DATA = {
             label: 'Modo Avatar',
             image: 'assets/avatar-pov.jpg',
             alt: 'Vista conceptual en primera persona caminando por un paseo del parque frente a un looping',
-            heading: 'Visita tu parque en primera persona',
-            text: 'Camina con joystick analógico y cámara libre, sube a tus atracciones, usa los aseos, gana dinero limpiando o reparando y vive su propia historia de 6 capítulos.'
+            heading: 'Visita parques en primera persona (tuyo y futuros de amigos)',
+            text: 'Camina con joystick analógico y cámara libre, sube a las atracciones, usa los aseos y genera ingresos al interactuar. Es la base directa para las futuras visitas online a parques de amigos.'
           },
           {
             id: 'winter',
@@ -83,7 +83,7 @@ window.TPS_DATA = {
       features: {
         eyebrow: 'Bondades y funciones',
         title: 'Todo lo que ya integra el motor',
-        subtitle: 'Cada sistema ha sido diseñado para funcionar de forma fluida en smartphones y tablets Android sin depender de servidores externos.',
+        subtitle: 'Un núcleo 3D portátil y ligero que funciona hoy en Android sin depender de servidores, y que está preparado para escalar a escritorio, posiblemente iOS y funciones online con amigos.',
         items: [
           {
             icon: 'coaster',
@@ -119,19 +119,19 @@ window.TPS_DATA = {
       },
       dlcs: {
         eyebrow: 'Arquitectura modular',
-        title: 'Sistema de expansiones DLC por APK',
-        subtitle: 'Cada expansión se empaqueta como módulo independiente sin icono propio, usando las mismas primitivas 3D del juego base mediante DlcManager.kt y AssetServer.kt.',
+        title: 'Sistema de expansiones DLC',
+        subtitle: 'Cada expansión se empaqueta como módulo independiente (actualmente por APK en Android) usando las mismas primitivas 3D del juego base mediante DlcManager.kt y AssetServer.kt.',
         devBadge: 'Integrado en desarrollo',
         items: [
           {
             name: 'Modo Avatar Visitante',
             version: 'v2.4.0',
             minGame: 'Base ≥ v1.6.0',
-            desc: 'Modo independiente desde el Menú Principal ("Visitar parque"). Camina en primera persona con joystick analógico, cámara libre y colisiones reales.',
+            desc: 'Modo independiente desde el Menú Principal ("Visitar parque"). Sienta la base jugable para visitar en primera persona tanto tus parques como, en el futuro, los de tus amigos.',
             highlights: [
               'Historia de 6 capítulos y retos propios (🎯 Retos)',
               'Trabajos activos: limpiar basura (+12 €), arreglar mobiliario (+18 €) y reparar averías (+40 €)',
-              'Botón "Usar aseos" e ingresos reflejados en Carrera y Modo Libre'
+              'Botón "Usar aseos" e ingresos reales reflejados en Carrera y Modo Libre'
             ]
           },
           {
@@ -160,54 +160,74 @@ window.TPS_DATA = {
       specs: {
         eyebrow: 'Ficha técnica',
         title: 'Especificaciones del proyecto',
-        subtitle: 'Diseñado con arquitectura limpia, offline-first y preparada para crecer hacia escritorio y futuras expansiones.',
+        subtitle: 'Un núcleo web 3D portátil con capa de abstracción multiplataforma preparada para escritorio, posible iOS y servicios online.',
         rows: [
           { label: 'Nombre provisional', value: 'Theme Park Studio' },
           { label: 'Estudio / Desarrollador', value: 'OneTM Labs' },
           { label: 'Versión interna actual', value: 'v2.23.0 (versionCode 47)' },
           { label: 'Estado de publicación', value: 'En desarrollo — sin descarga pública' },
+          { label: 'Plataforma actual (en dev)', value: 'Android (minSdk 24 · targetSdk 35 · arm64-v8a)' },
+          { label: 'Plataformas previstas', value: 'Windows, Linux, macOS y posiblemente iOS (*)' },
+          { label: 'Modo de juego / Red', value: 'Jugable offline + backend online planificado (amigos, visitas e ingresos)' },
           { label: 'Motor 3D y render', value: 'Three.js 0.160.0 + ACES Filmic Tone Mapping' },
-          { label: 'Host nativo Android', value: 'Kotlin WebView (com.themeparkstudio.app)' },
-          { label: 'Compatibilidad Android', value: 'minSdk 24 · targetSdk 35 · arm64-v8a' },
-          { label: 'Funcionamiento offline', value: '100% local (Three.js + fuentes Rubik y Secular One)' },
+          { label: 'Host Android actual', value: 'Kotlin WebView (com.themeparkstudio.app)' },
+          { label: 'Capa multiplataforma', value: 'platform.js (AndroidBridge / futuro LPDesktopBridge e iOS)' },
           { label: 'Sistema de idiomas', value: 'LPI18N (.strings) — Español (€) e Inglés ($)' },
-          { label: 'Interfaz', value: 'Console Edition oscura translúcida con cajones deslizables' },
-          { label: 'Capa multiplataforma', value: 'platform.js (AndroidBridge / futuro LPDesktopBridge)' },
           { label: 'Firma y CI', value: 'Keystore privado en GitHub Secrets + GitHub Actions' }
         ]
       },
       roadmap: {
         eyebrow: 'Transparencia de desarrollo',
         title: 'Qué tenemos pendiente de integrar',
-        subtitle: 'Estas son las mejoras, expansiones y funciones en red planificadas para próximas fases del proyecto.',
+        subtitle: 'Estas son las plataformas, el backend online social y las expansiones planificadas para las próximas fases del proyecto.',
         statusLabels: {
           planned: 'Planificado',
           ongoing: 'En progreso',
-          future: 'Fase futura'
+          future: 'Próxima fase'
         },
         groups: [
           {
-            title: 'Próximas mejoras prioritarias',
+            title: 'Multiplataforma y núcleo',
             items: [
               {
                 status: 'planned',
-                name: 'Versiones de escritorio (Windows / Linux / macOS)',
-                desc: 'Empaquetar el mismo bundle offline mediante Tauri o Electron aprovechando la capa platform.js y abriendo soporte para Steamworks SDK.'
-              },
-              {
-                status: 'ongoing',
-                name: 'Pulido gráfico continuo',
-                desc: 'Mejorar geometrías y texturas de atracciones, iluminación decorativa nocturna y preparación de props estacionales.'
+                name: 'Windows, Linux y macOS',
+                desc: 'Empaquetar el mismo núcleo Three.js con Tauri o Electron mediante platform.js, con soporte nativo para teclado/ratón y Steamworks SDK.'
               },
               {
                 status: 'planned',
-                name: 'Optimización de rendimiento en gama media',
-                desc: 'Ajustes de lotes de geometría y perfiles gráficos para parques con gran número de visitantes y atracciones simultáneas.'
+                name: 'Posible versión para iOS',
+                desc: 'Reutilizar el bundle web 3D dentro de un contenedor nativo iOS adaptado a gestos táctiles y servicios del sistema.'
+              },
+              {
+                status: 'ongoing',
+                name: 'Pulido gráfico y rendimiento',
+                desc: 'Mejorar geometrías, texturas, iluminación nocturna y rendimiento en parques grandes con muchos visitantes y atracciones.'
               }
             ]
           },
           {
-            title: 'Futuros paquetes DLC',
+            title: 'Backend online y amigos',
+            items: [
+              {
+                status: 'planned',
+                name: 'Sistema de amigos e interacción social',
+                desc: 'Backend online para añadir amigos, explorar sus parques y conectar cuentas entre plataformas.'
+              },
+              {
+                status: 'planned',
+                name: 'Visitas a parques con ingresos reales',
+                desc: 'Los jugadores podrán visitar los parques de sus amigos en Modo Avatar, consumir, usar atracciones y hacer que el dueño del parque gane dinero real dentro del juego.'
+              },
+              {
+                status: 'future',
+                name: 'Cross-save, planos y noticias web',
+                desc: 'Sincronización en la nube entre dispositivos, compartir plantillas por código corto y feed remoto de novedades.'
+              }
+            ]
+          },
+          {
+            title: 'Expansiones DLC y logros',
             items: [
               {
                 status: 'planned',
@@ -218,26 +238,11 @@ window.TPS_DATA = {
                 status: 'planned',
                 name: 'Actos de historia modulares',
                 desc: 'Paquetes de capítulos adicionales cargables directamente por el motor del Modo Historia.'
-              }
-            ]
-          },
-          {
-            title: 'Online y comunidad (fase posterior)',
-            items: [
-              {
-                status: 'future',
-                name: 'Feed de noticias web opcional',
-                desc: 'Conectar un endpoint remoto ligero para actualizar el panel de Novedades sin esperar a una nueva APK.'
-              },
-              {
-                status: 'future',
-                name: 'Cross-save y visitas a parques',
-                desc: 'Sincronización de partidas en la nube, visita a parques de amigos y compartición de plantillas mediante códigos cortos.'
               },
               {
                 status: 'future',
                 name: 'Logros en Google Play Games y Steam',
-                desc: 'Integración de logros y presencia a través de LPPlatform y LPSocial.'
+                desc: 'Integración de logros y presencia social a través de LPPlatform y LPSocial.'
               }
             ]
           }
@@ -285,7 +290,7 @@ window.TPS_DATA = {
         ]
       },
       footer: {
-        tagline: 'Constructor de parques temáticos en 3D desarrollado por OneTM Labs. Página informativa en actualización continua.',
+        tagline: 'Constructor de parques temáticos en 3D desarrollado por OneTM Labs. (*) Windows, Linux, macOS e iOS están en la hoja de ruta junto al backend online social.',
         updateNote: 'Actualizaciones de contenido centralizadas en data/project-data.js.',
         rights: 'Todos los derechos reservados.'
       }
@@ -293,7 +298,7 @@ window.TPS_DATA = {
 
     en: {
       pageTitle: 'Theme Park Studio — 3D Theme Park Builder (In Development)',
-      pageDesc: 'Explore Theme Park Studio, an offline-first 3D theme park builder powered by Three.js and native Kotlin for Android. Features, modular DLCs, technical specs, and roadmap.',
+      pageDesc: 'Explore Theme Park Studio, a 3D theme park builder (in active development on Android, planned for Windows, Linux, macOS and possibly iOS) with an offline-capable core and a planned online social backend for friends, park visits and revenue.',
       nav: {
         features: 'Features',
         dlcs: 'DLCs',
@@ -303,16 +308,16 @@ window.TPS_DATA = {
       },
       hero: {
         status: 'Active development · Internal build v2.23.0',
-        title: 'Build, manage and walk your own 3D theme park',
-        subtitle: 'Theme Park Studio is a 100% offline 3D theme park builder and simulator powered by Three.js and a native Kotlin Android host. No public downloads yet — follow its features and upcoming integrations right here.',
+        title: 'Build, manage and share your own 3D theme park',
+        subtitle: 'Theme Park Studio is a 3D theme park builder and simulator with an offline-capable core and a planned online backend so you can add friends, visit their parks, and earn in-game revenue from visitors. Currently developed on Android, with planned support for Windows, Linux, macOS and possibly iOS.',
         ctaPrimary: 'Explore features',
         ctaSecondary: 'View roadmap',
         note: 'Provisional title · No public download during active development'
       },
       stats: [
-        { value: '100%', label: 'Offline (no connection needed)' },
+        { value: 'Offline + Online', label: 'Local core + planned social backend' },
+        { value: 'Cross-platform', label: 'Android · Windows · Linux · macOS · iOS*' },
         { value: 'v2.23.0', label: 'Internal build' },
-        { value: '3 DLCs', label: 'Active APK modules' },
         { value: 'ES / EN', label: 'Built-in languages' }
       ],
       showcase: {
@@ -341,8 +346,8 @@ window.TPS_DATA = {
             label: 'Avatar Mode',
             image: 'assets/avatar-pov.jpg',
             alt: 'Conceptual first-person view walking along a park promenade toward a coaster loop',
-            heading: 'Explore your park in first person',
-            text: 'Walk with an analog joystick and free-look camera, ride attractions, use restrooms, earn money cleaning or repairing, and play a 6-chapter Visitor story.'
+            heading: 'Walk parks in first person (yours & soon friends’)',
+            text: 'Walk with an analog joystick and free-look camera, ride attractions, use restrooms and generate revenue through interactions — the direct foundation for future online friend park visits.'
           },
           {
             id: 'winter',
@@ -357,7 +362,7 @@ window.TPS_DATA = {
       features: {
         eyebrow: 'Strengths & features',
         title: 'Everything already built into the engine',
-        subtitle: 'Every system is crafted to run smoothly on Android smartphones and tablets with zero external server dependency.',
+        subtitle: 'A lightweight, portable 3D core that currently runs offline on Android and is architected to scale to desktop, possibly iOS, and online social features with friends.',
         items: [
           {
             icon: 'coaster',
@@ -393,19 +398,19 @@ window.TPS_DATA = {
       },
       dlcs: {
         eyebrow: 'Modular architecture',
-        title: 'APK-based DLC expansion system',
-        subtitle: 'Each expansion ships as a standalone launcher-less APK module sharing the exact same 3D primitives as the base game via DlcManager.kt and AssetServer.kt.',
+        title: 'Modular DLC expansion system',
+        subtitle: 'Each expansion ships as an independent module (currently APK-based on Android) sharing the exact same 3D primitives as the base game via DlcManager.kt and AssetServer.kt.',
         devBadge: 'Integrated in dev',
         items: [
           {
             name: 'Visitor Avatar Mode',
             version: 'v2.4.0',
             minGame: 'Base ≥ v1.6.0',
-            desc: 'Standalone Main Menu mode ("Visit park"). Walk in first person with an analog joystick, free-look camera and real collisions.',
+            desc: 'Standalone Main Menu mode ("Visit park"). Lays the playable foundation to visit both your own parks and, in the future, your friends’ parks in first person.',
             highlights: [
               '6-chapter Visitor story & challenges (🎯 Challenges)',
               'Active jobs: clean litter (+€12), fix furniture (+€18) and repair breakdowns (+€40)',
-              '"Use restroom" interaction & revenue banners in Career and Sandbox'
+              '"Use restroom" interaction & real revenue banners in Career and Sandbox'
             ]
           },
           {
@@ -434,54 +439,74 @@ window.TPS_DATA = {
       specs: {
         eyebrow: 'Technical sheet',
         title: 'Project specifications',
-        subtitle: 'Built with a clean, offline-first architecture designed to scale cleanly to desktop and future expansions.',
+        subtitle: 'A portable 3D web core with a cross-platform abstraction layer built for desktop, possibly iOS, and future online services.',
         rows: [
           { label: 'Provisional title', value: 'Theme Park Studio' },
           { label: 'Studio / Developer', value: 'OneTM Labs' },
           { label: 'Current internal build', value: 'v2.23.0 (versionCode 47)' },
           { label: 'Release status', value: 'In development — no public download' },
+          { label: 'Current platform (in dev)', value: 'Android (minSdk 24 · targetSdk 35 · arm64-v8a)' },
+          { label: 'Planned platforms', value: 'Windows, Linux, macOS and possibly iOS (*)' },
+          { label: 'Play mode / Networking', value: 'Offline-capable core + planned online backend (friends, visits & revenue)' },
           { label: '3D engine & rendering', value: 'Three.js 0.160.0 + ACES Filmic Tone Mapping' },
-          { label: 'Native Android host', value: 'Kotlin WebView (com.themeparkstudio.app)' },
-          { label: 'Android compatibility', value: 'minSdk 24 · targetSdk 35 · arm64-v8a' },
-          { label: 'Offline support', value: '100% local (Three.js + Rubik & Secular One fonts)' },
+          { label: 'Current Android host', value: 'Kotlin WebView (com.themeparkstudio.app)' },
+          { label: 'Cross-platform layer', value: 'platform.js (AndroidBridge / future LPDesktopBridge & iOS)' },
           { label: 'Localization system', value: 'LPI18N (.strings) — Spanish (€) & English ($)' },
-          { label: 'Interface style', value: 'Dark-glass Console Edition with slide-in drawers' },
-          { label: 'Cross-platform layer', value: 'platform.js (AndroidBridge / future LPDesktopBridge)' },
           { label: 'Signing & CI', value: 'Private keystore in GitHub Secrets + GitHub Actions' }
         ]
       },
       roadmap: {
         eyebrow: 'Development transparency',
         title: 'What is still pending to integrate',
-        subtitle: 'Planned enhancements, expansions and online systems scheduled for upcoming phases of development.',
+        subtitle: 'Planned target platforms, the online social backend, and expansions scheduled for upcoming phases of development.',
         statusLabels: {
           planned: 'Planned',
           ongoing: 'In progress',
-          future: 'Later phase'
+          future: 'Next phase'
         },
         groups: [
           {
-            title: 'High-priority next enhancements',
+            title: 'Multiplatform & core',
             items: [
               {
                 status: 'planned',
-                name: 'Desktop builds (Windows / Linux / macOS)',
-                desc: 'Wrap the same offline bundle with Tauri or Electron using platform.js, opening native support for Steamworks SDK.'
-              },
-              {
-                status: 'ongoing',
-                name: 'Ongoing graphical polish pass',
-                desc: 'Upgrade ride geometry and textures, richer night decorative lighting, and seasonal prop hooks.'
+                name: 'Windows, Linux & macOS',
+                desc: 'Wrap the shared Three.js core with Tauri or Electron via platform.js, with native mouse/keyboard support and Steamworks SDK.'
               },
               {
                 status: 'planned',
-                name: 'Mid-range device performance tuning',
-                desc: 'Geometry batching and quality-tier refinements for large parks with high guest and ride counts.'
+                name: 'Possible iOS version',
+                desc: 'Reuse the 3D web bundle inside a native iOS shell tailored for touch gestures and platform services.'
+              },
+              {
+                status: 'ongoing',
+                name: 'Graphical polish & performance',
+                desc: 'Upgraded ride geometry, textures, night lighting and tuning for large parks with high guest and ride counts.'
               }
             ]
           },
           {
-            title: 'Future DLC packs',
+            title: 'Online backend & friends',
+            items: [
+              {
+                status: 'planned',
+                name: 'Friends system & social interaction',
+                desc: 'Online backend to add friends, browse their parks and link accounts across platforms.'
+              },
+              {
+                status: 'planned',
+                name: 'Friend park visits with real revenue',
+                desc: 'Players will visit friends’ parks in Avatar Mode, ride attractions and buy items so the park owner earns real in-game money.'
+              },
+              {
+                status: 'future',
+                name: 'Cross-save, blueprints & web news',
+                desc: 'Cloud save sync across devices, short-code blueprint sharing and a remote news feed.'
+              }
+            ]
+          },
+          {
+            title: 'DLC expansions & achievements',
             items: [
               {
                 status: 'planned',
@@ -492,26 +517,11 @@ window.TPS_DATA = {
                 status: 'planned',
                 name: 'Modular Story Acts',
                 desc: 'Additional chapter packs loaded directly by the Story Mode engine.'
-              }
-            ]
-          },
-          {
-            title: 'Online & community (later phase)',
-            items: [
-              {
-                status: 'future',
-                name: 'Optional web news feed',
-                desc: 'Connect a lightweight remote endpoint for the News panel without requiring a full APK update.'
-              },
-              {
-                status: 'future',
-                name: 'Cloud cross-save & park visits',
-                desc: 'Cross-device save sync, visiting friends’ parks, and short-code blueprint sharing.'
               },
               {
                 status: 'future',
                 name: 'Google Play Games & Steam achievements',
-                desc: 'Achievements and presence integration powered by LPPlatform and LPSocial.'
+                desc: 'Achievements and social presence integration powered by LPPlatform and LPSocial.'
               }
             ]
           }
@@ -559,7 +569,7 @@ window.TPS_DATA = {
         ]
       },
       footer: {
-        tagline: '3D theme park builder crafted by OneTM Labs. Informational page kept continuously up to date.',
+        tagline: '3D theme park builder crafted by OneTM Labs. (*) Windows, Linux, macOS and iOS are on the roadmap alongside the online social backend.',
         updateNote: 'Content updates are centralized in data/project-data.js.',
         rights: 'All rights reserved.'
       }
